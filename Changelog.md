@@ -1,6 +1,6 @@
 ## Robotium Changelog
 
-## Robotium 5.4.1
+### Robotium 5.4.1
 
 This version of Robotium comes with several cool new features like illustrate, clickInRecyclerView and commandLogging. We’ve also updated the Activity handling and the various click methods.
 
@@ -26,7 +26,7 @@ Bugs/Enhancements fixed:
   * Issue-661 - xpath result contains only one node
   * Issue-673 - stop ActivityMonitor when calling finishOpenedActivities
 
-## Robotium 5.3.1
+### Robotium 5.3.1
 
 We’ve focused on improving various parts of Robotium. For example the click logic and speed has been improved. We’ve introduced new features like setWiFiData() and fixed bugs in various areas.
 
@@ -41,7 +41,7 @@ We’ve focused on improving various parts of Robotium. For example the click lo
   * The scroll methods now support RecyclerViews.
   * In Solo.Config trackActivities can be set to false to turn off Activity handling.
 
-## Robotium 5.2.1
+### Robotium 5.2.1
 
 We’ve focused on improving the various scroll methods, both by speeding them up and also by improving the logic. We’ve introduced new features like unlockScreen() and fixed bugs in various areas.
 
@@ -53,7 +53,7 @@ We’ve focused on improving the various scroll methods, both by speeding them u
   * scrollViewToSide(View view, Side side, float scrollPosition, int stepCount) - Parameter stepCount for users to decide the speed of the scroll.
 
 
-## Robotium 5.1
+### Robotium 5.1
 
 Our work on improving Robotium has continued and we now have the fastest, most accurate and stable version of Robotium yet.
 
@@ -68,7 +68,7 @@ Note: package name is now: com.robotium.solo.
   * setNavigationDrawer(int status) - Sets the status of the NavigationDrawer.
   * getConfig() - Returns the Config used by Robotium.
 
-## Robotium 5.0.1
+### Robotium 5.0.1
 
 A new SoloConfig class is Included in this release, where Robotium Developers can change various things like default timeouts, screenshot location, screenshot type, scrolling, and web element click behaviour. Also several improvements to the internal classes.
 
@@ -97,7 +97,7 @@ New class Solo.Config:
   * The internal View handling.
   * TakeScreenshot() now supports GLSurfaceViews with OpenGL ES 3.0.
 
-## Robotium 4.3.1
+### Robotium 4.3.1
 
 Purely a maintenance release where bugs have been fixed and support for Android API level 19 is added
 
@@ -119,7 +119,7 @@ Purely a maintenance release where bugs have been fixed and support for Android 
   * clickOnActionbarHomeButton() Fixed thread access warning
   * waitForView(View view) Improved recognition of Views
 
-## Robotium 4.3
+### Robotium 4.3
 
 The main goal of this release has been to go over the existing code and improve it. Besides bug fixes and improvements, new features have also been introduced.
 
@@ -148,7 +148,7 @@ The main goal of this release has been to go over the existing code and improve 
   * getCurrentWebElements() better css and xpath support
 
 
-## Robotium 4.2
+### Robotium 4.2
 This version comes with some really cool new features like pinchToZoom and startScreenshotSequence. Besides new functionality a lot of effort has gone into updating existing methods to make them more stable. Also the web functionality has been re-written in order to have full support for existing web frameworks.
 
 **New Functionality:**
@@ -176,7 +176,7 @@ This version comes with some really cool new features like pinchToZoom and start
   * getSmallTimeout()
   * setSmallTimeout(int milliseconds)
 
-## Robotium 4.1
+### Robotium 4.1
 A lot of work has gone into fixing issues and improving the overall experience making this the best version of Robotium yet!.
 
 **New Functionality:**
@@ -188,7 +188,7 @@ A lot of work has gone into fixing issues and improving the overall experience m
   * getView(int id, int index)
   * takeScreenshot() also works with GLSurfaceViews
 
-## Robotium 4.0
+### Robotium 4.0
 Robotium now supports hybrid apps. Web support has been built in, searchText(), waitForText(), clickOnText(),  scroll() methods, takeScreenShot() etc, now support WebViews.
 
 **New Functionality:**
@@ -225,7 +225,7 @@ Robotium now supports hybrid apps. Web support has been built in, searchText(), 
   * finishInactiveActivities()
   * getCurrentXViews //replaced by getCurrentViews(Class classToFilterBy). Example: getCurrentViews(ListView.class)
 
-## Robotium 3.6
+### Robotium 3.6
 Full support for Android 4.2 (API Level 17). A part from several bug fixes, more optimisations and improvements have been done which results in the fastest and best Robotium to date.
 
 **New Functionality:**
@@ -233,7 +233,7 @@ Full support for Android 4.2 (API Level 17). A part from several bug fixes, more
   * scrollListToLine(int index, int line)
   * scrollListToLine(AbsListView listView, int line)
 
-## Robotium 3.5.1
+### Robotium 3.5.1
 New functionality, bug fixes and more improvements to the activity handling. The memory footprint has been further reduced  making this version of Robotium even lighter then before..
 
 **New Functionality:**
@@ -245,7 +245,7 @@ New functionality, bug fixes and more improvements to the activity handling. The
   * getCurrentNumberPickers()
 
 
-## Robotium 3.4.1
+### Robotium 3.4.1
 New functionality, bug fixes, as well as important changes to the activity handling. The memory footprint is reduced significantly and big test projects which had memory issues before run well now.
 
 **New Functionality:**
@@ -260,7 +260,7 @@ New functionality, bug fixes, as well as important changes to the activity handl
   * takeScreenShot(String filename)
 
 
-## Robotium 3.3
+### Robotium 3.3
 Besides implementing new features and fixing bugs, areas which have previously been problematic have now been modified. The first area is the scroll functionality that has been modified in order to better decide which object that should be scrolled. The second area is the Activity manager.  The garbage collector can now garbage collect an Activity and all its objects without Robotium blocking it. This leads to a much smaller memory footprint.
 
 **New Functionality:**
@@ -268,7 +268,7 @@ Besides implementing new features and fixing bugs, areas which have previously b
   * takeScreenshot()
   * clickOnActionBarItem(int resourceId)
 
-## Robotium 3.2.1
+### Robotium 3.2.1
 Many bugs have been fixed and new functionality has been implemented.
 
 **New Functionality:**
@@ -280,7 +280,7 @@ Many bugs have been fixed and new functionality has been implemented.
   * getCurrentActivity() not returning the correct Activity when back key is used (on Android 3.0+)
 
 
-## Robotium 3.1
+### Robotium 3.1
 Most efforts have gone into improvements and also fixing issues that were
 introduced in the 3.0 release. Also, many improvements have been made
 in the activity methods. If you have had issues with
@@ -289,7 +289,7 @@ finishOpenedActivities() then please try this version instead.
 **New Functionality:**
   * getView(Class viewClass, int index)   //Returns a view with a given class and index
 
-## Robotium 3.0
+### Robotium 3.0
 This release is
 the fastest, lightest and most stable version of Robotium yet. More or
 less all the code has been modified and improved in one way or
@@ -311,7 +311,7 @@ finishOpenedActivities() instead.
   * finalize() does not close activies anymore!
   * searchText() also searches error messages.
 
-## Robotium 2.5
+### Robotium 2.5
 Robotium now supports
 Android 3.2, Honecomb. Some minor annoying issues have also been fixed
 to improve the overall experience.
@@ -321,7 +321,7 @@ to improve the overall experience.
   * getButton(String text, boolean onlyVisible)
   * getEditText(String text, boolean onlyVisible)
 
-## Robotium 2.4
+### Robotium 2.4
 Most of the work in this release has
 gone into correcting defects and improving Robotium. The assert
 methods have been re-designed in order to improve stability.
@@ -329,14 +329,14 @@ methods have been re-designed in order to improve stability.
 **New Functionality:**
   * waitForActivity(String name) which includes a default timeout of 20 seconds (similar to the other waitFor methods).
 
-## Robotium 2.3
+### Robotium 2.3
 It is mainly a maintenance release where
 the issues reported have been corrected.
 
 **New Functionality:**
   * getActivityMonitor() which returns the activity monitor used by Robotium. Some users have requested the possibility to disable it in order to set up their own activity monitors
 
-## Robotium 2.2
+### Robotium 2.2
 The biggest news in this release is a
 new constructor which allows for only the instrumentation object to be
 given: Solo(Instrumentation instrumentation). The Activity can later
@@ -357,7 +357,7 @@ been made to improve performance and memory footprint.
   * setSlidingDrawer(int index, int status)
   * setSlidingDrawer(`SlidingDrawer` slidingDrawer, int status)
 
-## Robotium 2.1
+### Robotium 2.1
 This release
 not only brings new features but also a lot of internal changes and
 improvements. Most of the work in this release has gone into making
@@ -375,7 +375,7 @@ date.
   * clickInList() has been completely re-designed to support all list implementations.
   * Scrolling of scrollViews has also been completely re-designed to increase speed and accuracy
 
-## Robotium 2.0.1
+### Robotium 2.0.1
 The 2.0 issues have been solved and
 now it should work really well. It has been optimized and improved and
 it is definitely faster then previous releases. It also supports more
@@ -390,7 +390,7 @@ release.
   * setProgressBar(index, progress)
   * Full support for `ExpandableListViews`
 
-## Robotium 2.0
+### Robotium 2.0
 In this release two major problems have been resolved. The first problem was that in some application all views were not found. The second problem was that finalize() sometimes did not successfully close down Applications when used in a tearDown. To solve these problems some parts of Robotium have been fully rewritten and
 improved.  Besides resolving these issues, optimizations and bugfixes
 have also been made.
@@ -403,7 +403,7 @@ have also been made.
   * setProgressBar(index, progress)
   * Full support for `ExpandableListViews`
 
-## Robotium 1.9.0
+### Robotium 1.9.0
 This is a release where most of the
 work has gone into stability issues. After increasing so much in
 functionality ever since the first release, this work was needed in
@@ -424,7 +424,7 @@ precise.
   * `ScrollList`() that is now twice as fast as before and exactly one page is scrolled at a time.
   * Multiple changes have also been made into various methods in order to not only improve functionality but also performance and stability
 
-## Robotium 1.8.0
+### Robotium 1.8.0
 It brings new functionality as well as
 many bug fixes and improvements in the existing code.
 
@@ -440,14 +440,14 @@ many bug fixes and improvements in the existing code.
   * enterText() that works in a whole new way now and will work much better and faster then the last solution for entering text
   * scrollDown() and scrollUp() have been optimized and also now check for and locate a draggable area before trying to scroll
 
-## Robotium 1.7.1
+### Robotium 1.7.1
 Fix to a problem where sometimes
 Robotium would not return to the shown activity after a dialog was
 shown. That problem is now fixed and probably it fixes a
 lot of other issues that people have experienced. Besides that, some
 other small bugfixes have been made.
 
-## Robotium 1.7.0
+### Robotium 1.7.0
 In this release a great deal of time and effort went into improving
 the existing functionality.
 
@@ -460,7 +460,7 @@ the existing functionality.
   * clickOnMenuItem(String text, boolean subMenu)
   * waitForActivity() and more.
 
-## Robotium 1.6.0
+### Robotium 1.6.0
 A lot of improvements have been done to the previous methods especially the click, search and scroll methods. Also a lot more logging is done and more precise Assert messages are shown.
 
 **New Functionality:**
@@ -476,7 +476,7 @@ A lot of improvements have been done to the previous methods especially the clic
   * clickOnText(Stringtext, int match)
   * clickLongOnText(String text, int match)
 
-## Robotium 1.5.0
+### Robotium 1.5.0
 This release includes full support for Dialogs, Toasts, Menus and
 Context Menus for all the methods in Robotium!
 
@@ -488,7 +488,7 @@ Context Menus for all the methods in Robotium!
   * isRadioButtonChecked()
   * waitForDialogToClose()
 
-## Robotium 1.4.0
+### Robotium 1.4.0
 A lot of work has gone into optimizing and improving the existing
 functionality. More or less all the methods have been modified and
 improved. Robotium is now well prepared for a wide variety of Android
@@ -500,7 +500,7 @@ There is no need to add the GET\_TASKS permission tag into the application that 
   * clickInList()
   * clickOnToggleButton()
 
-## Robotium 1.3.1
+### Robotium 1.3.1
 A lot of work has gone into making it even faster then before. It is
 also more robust now as more checks are done before Robotium tries to
 do something. This results in a more stable and secure execution.
@@ -511,7 +511,7 @@ do something. This results in a more stable and secure execution.
   * clickLongOnScreen()
   * clickLongOnTextAndPress()
 
-## Robotium 1.2.1
+### Robotium 1.2.1
 A lot of work has been done to improve the architecture for faster execution. Robotium-Solo is now blazingly fast. Also most of the previous methods have been rewrittenin order to improve speed, decision makings and stability.
 
 **New Functionality:**
@@ -519,7 +519,7 @@ A lot of work has been done to improve the architecture for faster execution. Ro
   * pressSpinnerItem()
   * getCurrentListViews()
 
-## Robotium 1.1.1
+### Robotium 1.1.1
 Changes include clicking on menu items, clicking on back hard key, much more
 advanced enterText() that works in all text fields. Also general
 optimizations of the code has been performed for a stable and fast

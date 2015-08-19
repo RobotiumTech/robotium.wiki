@@ -39,7 +39,6 @@ public class EditorTest extends
   
   public void testPreferenceIsSaved() throws Exception {
   
-  	        solo.sendKey(Solo.MENU);
 		solo.clickOnText("More");
 		solo.clickOnText("Preferences");
 		solo.clickOnText("Edit File Extensions");

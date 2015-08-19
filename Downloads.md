@@ -1,5 +1,5 @@
 # Downloads
-Google no longer accepts uploading of new binaries to the Google Code page. The files are now hosted at [Bintray](https://bintray.com/robotium/generic/releases/view).
+The files are hosted at [Bintray](https://bintray.com/robotium/generic/releases/view).
 
 ## Current Direct Downloads
 

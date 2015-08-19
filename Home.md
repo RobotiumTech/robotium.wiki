@@ -2,7 +2,7 @@
 Robotium is an Android test automation framework that has full support for native and hybrid applications. Robotium makes it easy to write powerful and robust automatic black-box UI tests for Android applications. With the support of Robotium, test case developers can write function, system and user acceptance test scenarios, spanning multiple Android activities.
 
 
-See [Questions & Answers](http://code.google.com/p/robotium/wiki/QuestionsAndAnswers) [http://code.google.com/p/robotium/wiki/QuestionsAndAnswers Questions & Answers] for common Robotium questions and answers. 
+See [Questions & Answers](http://code.google.com/p/robotium/wiki/QuestionsAndAnswers) for common Robotium questions and answers. 
 <br>
 
 See [Getting Started](https://code.google.com/p/robotium/wiki/Getting_Started) for instructions and examples on how to create your first Robotium tests. 

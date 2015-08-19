@@ -1,5 +1,5 @@
 ## Getting started
-Follow the instructions below if you want to see how Robotium works and how an Android test project looks like. If you want to create a new test project then please go to the [step-by-step tutorials page.](http://code.google.com/p/robotium/wiki/RobotiumTutorials)
+Follow the instructions below if you want to see how Robotium works and how an Android test project looks like. If you want to create a new test project then please go to the [step-by-step tutorials page.](https://github.com/RobotiumTech/robotium/wiki/Robotium-Tutorials)
 
 
 ## Example test project

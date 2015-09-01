@@ -1,6 +1,6 @@
 ### How do I get started with Robotium?
 
-Download the [Robotium jar](http://dl.bintray.com/robotium/generic/robotium-solo-5.3.1.jar) and add it to your test project's build path. For further instructions go to our [getting started page.](http://code.google.com/p/robotium/wiki/Getting_Started) There you will find a link to the tutorials page and an example test projects that can be downloaded and run through Android Studio & Eclipse.
+Download the [Robotium jar](http://dl.bintray.com/robotium/generic/robotium-solo-5.3.1.jar) and add it to your test project's build path. For further instructions go to our [getting started page.](https://github.com/RobotiumTech/robotium/wiki/Getting-Started) There you will find a link to the tutorials page and an example test projects that can be downloaded and run through Android Studio & Eclipse.
 
 
 ### Which versions of Android does Robotium support?
@@ -29,13 +29,7 @@ That means that the test project is locked to the `targetPackage`. Going outside
 
 ### Can I use Robotium if I only have the apk file?
 
-Yes you can. You do not need to have the source code. More information is [found here.](http://code.google.com/p/robotium/wiki/RobotiumForAPKFiles)
-
-
-### Can I use Robotium on pre-installed applications?
-
-Yes you can if you have a rooted phone. More information is [found here.](http://code.google.com/p/robotium/wiki/RobotiumForPreInstalledApps)
-
+Yes you can. You do not need to have the source code. Install the free trial of [Robotium Recorder](http://robotium.com/pages/installation-android-studio) to see how the tests should be set up. 
 
 ### Can I use Robotium with hybrid (web) applications?
 

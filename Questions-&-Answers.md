@@ -15,6 +15,9 @@ Yes it does. One just needs to connect the device to the computer and execute th
 
 You can access the [Javadoc online](http://robotium.googlecode.com/svn/doc/index.html)  to see a full list of Robotium features. You can also download the [Javadoc](http://dl.bintray.com/robotium/generic/robotium-solo-5.3.1-javadoc.jar). The Javadoc is a jar file that builds on the zip file format. If you do not know how to extract its content you can rename it to .zip instead and extract it with your favourite zip extraction tool.
 
+### Can I use Robotium if I only have the apk file?
+
+Yes you can. You do not need to have the source code. Install the free trial of [Robotium Recorder](http://robotium.com/pages/installation-android-studio) to see how the tests should be set up. 
 
 ### Is it possible to write a test case that spans over 2 applications?
 
@@ -25,11 +28,6 @@ No, that is not possible. In the AndroidManifest.xml you state which target appl
 ```
 
 That means that the test project is locked to the `targetPackage`. Going outside of that target package is not allowed by the Android platform. Therefore you will need 2 test projects, one for each application.
-
-
-### Can I use Robotium if I only have the apk file?
-
-Yes you can. You do not need to have the source code. Install the free trial of [Robotium Recorder](http://robotium.com/pages/installation-android-studio) to see how the tests should be set up. 
 
 ### Can I use Robotium with hybrid (web) applications?
 

@@ -1,5 +1,24 @@
 ## Robotium Changelog
 
+### Robotium 5.5.1
+
+This version of Robotium comes with full support for Android 6.0! We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.
+
+
+**New Functionality:**
+
+  * scrollDownRecyclerView(int index) - Scroll down a RecyclerView matching a specified index
+  * scrollRecyclerViewToBottom(int index) - Scrolls a RecyclerView matching the specified index to the bottom
+  * scrollUpRecyclerView(int index) - Scrolls up a RecyclerView matching the specified index
+  * scrollRecyclerViewToTop(int index) - Scrolls a RecyclerView matching the specified index to the top
+  * pressSoftKeyboardGoButton() - Presses the soft keyboard go button
+  * pressSoftKeyboardDoneButton() - Presses the soft keyboard done button
+
+Bugs/Enhancements fixed:
+
+  * getView(int id) & getView(int id, int index) - Include resource name when not finding a View
+  * Issue-779: Taking Screenshot does not work on android M
+
 ### Robotium 5.4.1
 
 This version of Robotium comes with several cool new features like illustrate, clickInRecyclerView and commandLogging. We’ve also updated the Activity handling and the various click methods.

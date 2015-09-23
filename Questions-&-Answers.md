@@ -13,7 +13,7 @@ Yes it does. One just needs to connect the device to the computer and execute th
 
 ### Which features does Robotium support?
 
-You can access the [Javadoc online](http://robotium.googlecode.com/svn/doc/index.html)  to see a full list of Robotium features. You can also download the [Javadoc](http://dl.bintray.com/robotium/generic/robotium-solo-5.4.1-javadoc.jar). The Javadoc is a jar file that builds on the zip file format. If you do not know how to extract its content you can rename it to .zip instead and extract it with your favourite zip extraction tool.
+You can access the [Javadoc online](http://recorder.robotium.com/javadoc/)  to see a full list of Robotium features. You can also download the [Javadoc](http://dl.bintray.com/robotium/generic/robotium-solo-5.4.1-javadoc.jar). The Javadoc is a jar file that builds on the zip file format. If you do not know how to extract its content you can rename it to .zip instead and extract it with your favourite zip extraction tool.
 
 ### Can I use Robotium if I only have the apk file?
 

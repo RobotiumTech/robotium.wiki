@@ -1,6 +1,6 @@
 ## Robotium Changelog
 
-### Robotium 5.5.1
+### Robotium 5.5.2
 
 This version of Robotium comes with full support for Android 6.0! We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.
 
@@ -18,6 +18,8 @@ Bugs/Enhancements fixed:
 
   * getView(int id) & getView(int id, int index) - Include resource name when not finding a View
   * Issue-779: Taking Screenshot does not work on android M
+  * Issue-552: Solo.getViews() may return List with nulls in it
+  * Improved stability with WebViews
 
 ### Robotium 5.4.1
 

@@ -6,17 +6,17 @@ Follow the instructions below if you want to see how Robotium works and how an A
 
 ## Android Studio
 
-In the Downloads section you will find [ExampleTestProject\_AndroidStudio\_v5.3.zip](http://dl.bintray.com/robotium/generic/ExampleTestProject_AndroidStudio_v5.3.zip) which includes a sample Android Studio project with Robotium tests.
+In the Downloads section you will find [ExampleTestProject\_AndroidStudio\_v5.5.1.zip](http://dl.bintray.com/robotium/generic/ExampleTestProject_AndroidStudio_v5.5.1.zip) which includes a sample Android Studio project with Robotium tests.
 
-In the Android Studio welcome screen click “Open an existing Android Studio project”. Point to the unpacked ‘ExampleTestProject\_AndroidStudio\_v5.3’ folder. Android Studio will open the project.
+In the Android Studio welcome screen click “Open an existing Android Studio project”. Point to the unpacked ‘ExampleTestProject\_AndroidStudio\_v5.5.1’ folder. Android Studio will open the project.
 
 In the Project window find ‘NotePadTest.java’ in app/src/androidTest/java/com.example.android.notepad/. Right click NotePadTest.java and select ‘Run NotePadTest’ to run the tests on either emulator or device.
 
 ## Eclipse
 
-In the Downloads section you will find [ExampleTestProject\_Eclipse\_v5.3.zip](http://dl.bintray.com/robotium/generic/ExampleTestProject_Eclipse_v5.3.zip) which includes a sample application and an example test project.
+In the Downloads section you will find [ExampleTestProject\_Eclipse\_v5.5.1.zip](http://dl.bintray.com/robotium/generic/ExampleTestProject_Eclipse_v5.5.1.zip) which includes a sample application and an example test project.
 
-In Eclipse, import ExampleTestProject\_Eclipse\_v5.3.zip by clicking on File --> Import --> Existing Project into workspace --> Select archive file --> ExampleTestProject\_Eclipse\_v5.3.zip.
+In Eclipse, import ExampleTestProject\_Eclipse\_v5.3.zip by clicking on File --> Import --> Existing Project into workspace --> Select archive file --> ExampleTestProject\_Eclipse\_v5.5.1.zip.
 
 Then you can run these test cases either on the emulator or on device. You right click the test project and select Run As --> Run As Android JUnit Test.
 

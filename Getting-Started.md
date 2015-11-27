@@ -16,7 +16,7 @@ In the Project window find ‘NotePadTest.java’ in app/src/androidTest/java/co
 
 In the Downloads section you will find [ExampleTestProject\_Eclipse\_v5.5.1.zip](http://dl.bintray.com/robotium/generic/ExampleTestProject_Eclipse_v5.5.1.zip) which includes a sample application and an example test project.
 
-In Eclipse, import ExampleTestProject\_Eclipse\_v5.3.zip by clicking on File --> Import --> Existing Project into workspace --> Select archive file --> ExampleTestProject\_Eclipse\_v5.5.1.zip.
+In Eclipse, import ExampleTestProject\_Eclipse\_v5.5.1.zip by clicking on File --> Import --> Existing Project into workspace --> Select archive file --> ExampleTestProject\_Eclipse\_v5.5.1.zip.
 
 Then you can run these test cases either on the emulator or on device. You right click the test project and select Run As --> Run As Android JUnit Test.
 

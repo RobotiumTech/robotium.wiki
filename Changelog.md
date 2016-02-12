@@ -1,6 +1,6 @@
 ## Robotium Changelog
 
-### Robotium 5.5.3
+### Robotium 5.5.4
 
 This version of Robotium comes with full support for Android 6.0! We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.
 

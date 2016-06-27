@@ -2,7 +2,7 @@
 
 ### Robotium 5.6.0
 
-In this version of Robotium the Activity handling has been re-written and now Robotium is lighter then ever. We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.
+In this version of Robotium the Activity handling has been re-written and now Robotium is lighter then ever. We've also added new methods like clickInRecyclerView(int itemIndex, int recyclerViewIndex, int id) and Config.sleepDuration, Config.sleepMiniDuration (to adjust the execution speed, lower means faster). 
 
 
 **New Functionality:**

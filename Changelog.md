@@ -1,5 +1,22 @@
 ## Robotium Changelog
 
+### Robotium 5.6.0
+
+In this version of Robotium the Activity handling has been re-written and now Robotium is lighter then ever. We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.
+
+
+**New Functionality:**
+
+  * clickInRecyclerView(int itemIndex, int recyclerViewIndex, int id) - Clicks a View with a specified resource ID on the specified item index in the RecyclerView matching the specified RecyclerView index
+  * clickInList(int line, int index, int id) - Clicks a View with a specified resource id on the specified line in the list matching the specified index
+  * Config.sleepDuration - The sleep duration for the Sleeper sleep method
+  * Config.sleepMiniDuration - The sleep duration for the Sleeper sleepMini method
+
+Bugs/Enhancements fixed:
+
+  * Issue-828: CPU very high
+  * Issue-818: Non thread safe ActivityUtils
+
 ### Robotium 5.5.4
 
 This version of Robotium comes with full support for Android 6.0! We’ve also added new methods like scrollDownRecyclerView and pressSoftKeyboardDoneButton.

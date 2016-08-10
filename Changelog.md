@@ -1,6 +1,6 @@
 ## Robotium Changelog
 
-### Robotium 5.6.0
+### Robotium 5.6.1
 
 In this version of Robotium the Activity handling has been re-written and now Robotium is lighter then ever. We've also added new methods like clickInRecyclerView(int itemIndex, int recyclerViewIndex, int id) and Config.sleepDuration, Config.sleepMiniDuration (to adjust the execution speed, lower means faster). 
 
@@ -16,6 +16,7 @@ Bugs/Enhancements fixed:
 
   * Issue-828: CPU very high
   * Issue-818: Non thread safe ActivityUtils
+  * Issue-844: Scrolling a navigation drawer when there is a list in main fragment
 
 ### Robotium 5.5.4
 
